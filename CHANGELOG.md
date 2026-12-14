@@ -7,6 +7,7 @@ git-tag-based [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Build & packaging
+
 - Migrated the build backend from setuptools + `setuptools_scm` to
   **hatchling + hatch-vcs**; the version now derives from git tags and lands in
   a git-ignored `src/pdf2svg2pdf/_version.py`.
@@ -19,6 +20,7 @@ git-tag-based [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   tag push); removed the old root `ci-workflow.yml`.
 
 ### Code
+
 - Replaced the broken test suite (it was written against methods that never
   existed — `check_dependencies`, a `main` in the classic module, `cli(args)`)
   with tests that exercise the real API, plus a genuine PDF→SVG→PDF round-trip
@@ -32,12 +34,14 @@ git-tag-based [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Added type hints and a filter-API docstring to the classic module.
 
 ### Quality
+
 - Switched linting/formatting to **ruff** (replacing black, isort, flake8,
   bandit) and made `ruff check`, `ruff format`, and strict-ish `mypy` pass
   cleanly across the package.
 - Updated `.pre-commit-config.yaml` and the `Makefile` to the ruff/mypy toolchain.
 
 ### Docs
+
 - Rewrote the README from ~320 lines to a focused overview with an accurate API
   (the old one claimed `process()` returned a path — it does not).
 - Replaced the Sphinx/ReadTheDocs docs with a Jekyll + Just-the-Docs site under
@@ -45,5 +49,6 @@ git-tag-based [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   dependencies and the two filter hooks.
 
 ## [0.1.0] — Initial work
+
 - PDF→SVG→PDF conversion pipeline, CLI, and Python library.
 - Modular backend/filter architecture and the classic script-style module.

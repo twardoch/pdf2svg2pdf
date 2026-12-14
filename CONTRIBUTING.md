@@ -3,6 +3,7 @@
 Thank you for your interest in contributing to pdf2svg2pdf! This document provides guidelines and information for contributors.
 
 ## Table of Contents
+
 - [Getting Started](#getting-started)
 - [Development Setup](#development-setup)
 - [Testing](#testing)
@@ -13,6 +14,7 @@ Thank you for your interest in contributing to pdf2svg2pdf! This document provid
 ## Getting Started
 
 ### Prerequisites
+
 - Python 3.8 or higher
 - Git
 - External dependencies (see README.md for installation instructions):
@@ -23,16 +25,18 @@ Thank you for your interest in contributing to pdf2svg2pdf! This document provid
 ### Development Setup
 
 1. **Fork and clone the repository**
+
    ```bash
    git clone https://github.com/your-username/pdf2svg2pdf.git
    cd pdf2svg2pdf
    ```
 
-2. **Set up development environment**
+1. **Set up development environment**
+
    ```bash
    # Use our development setup script
    ./scripts/local-install.sh --dev
-   
+
    # Or manually:
    python -m pip install --upgrade pip
    pip install -e .[testing]
@@ -40,7 +44,8 @@ Thank you for your interest in contributing to pdf2svg2pdf! This document provid
    pre-commit install
    ```
 
-3. **Verify installation**
+1. **Verify installation**
+
    ```bash
    pytest tests/
    pdf2svg2pdf --help
@@ -86,21 +91,26 @@ pytest tests/test_integration.py
 This project uses several tools to maintain code quality:
 
 ### Formatting
+
 - **Black**: Code formatting
 - **isort**: Import sorting
 
 ### Linting
+
 - **flake8**: General linting
 - **bandit**: Security scanning
 - **mypy**: Type checking
 
 ### Pre-commit Hooks
+
 Pre-commit hooks automatically run these tools. Install them with:
+
 ```bash
 pre-commit install
 ```
 
 ### Manual Code Quality Checks
+
 ```bash
 # Format code
 black src tests
@@ -121,38 +131,45 @@ mypy src
 ### Pull Request Process
 
 1. **Create a feature branch**
+
    ```bash
    git checkout -b feature/your-feature-name
    ```
 
-2. **Make your changes**
+1. **Make your changes**
+
    - Write code following the style guidelines
    - Add or update tests
    - Update documentation if needed
 
-3. **Test your changes**
+1. **Test your changes**
+
    ```bash
    ./scripts/test.sh
    ```
 
-4. **Commit your changes**
+1. **Commit your changes**
+
    ```bash
    git add .
    git commit -m "Add feature: your feature description"
    ```
 
-5. **Push and create pull request**
+1. **Push and create pull request**
+
    ```bash
    git push origin feature/your-feature-name
    ```
 
 ### Commit Message Guidelines
+
 - Use imperative mood ("Add feature" not "Added feature")
 - Keep first line under 50 characters
 - Reference issues when applicable
 - Include more details in the body if needed
 
 ### Pull Request Checklist
+
 - [ ] Code follows style guidelines
 - [ ] Tests pass locally
 - [ ] New tests added for new functionality
@@ -165,27 +182,32 @@ mypy src
 ### For Maintainers
 
 1. **Prepare release**
+
    ```bash
    # Update CHANGELOG.md
    # Ensure all tests pass
    ./scripts/test.sh
-   
+
    # Build package
    ./scripts/build.sh
    ```
 
-2. **Create release**
+1. **Create release**
+
    ```bash
    ./scripts/release.sh --version 1.2.3 --push
    ```
 
-3. **Verify release**
+1. **Verify release**
+
    - Check GitHub Actions completion
    - Verify PyPI package
    - Test binary downloads
 
 ### Versioning
+
 This project uses [Semantic Versioning](https://semver.org/):
+
 - MAJOR: Incompatible API changes
 - MINOR: New functionality, backwards compatible
 - PATCH: Bug fixes, backwards compatible
@@ -193,22 +215,26 @@ This project uses [Semantic Versioning](https://semver.org/):
 ## Development Guidelines
 
 ### Code Organization
+
 - Keep modules focused and single-purpose
 - Use type hints where appropriate
 - Write docstrings for public functions
 - Handle errors gracefully
 
 ### Dependencies
+
 - Minimize external dependencies
 - Pin versions in requirements files
 - Document system dependencies clearly
 
 ### Performance
+
 - Consider memory usage for large files
 - Profile code for bottlenecks
 - Use appropriate data structures
 
 ### Security
+
 - Never commit secrets or keys
 - Validate user inputs
 - Use secure file operations

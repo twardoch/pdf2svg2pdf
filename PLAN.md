@@ -26,7 +26,7 @@ substantial decision is whether to:
 1. Invest in the modern layer — add mocked-backend tests, finish the `TODO`
    items in `converter.py` (timing, memory metrics), and retire the classic
    path; or
-2. Treat the classic path as the product and trim the modern layer down to what
+1. Treat the classic path as the product and trim the modern layer down to what
    earns its keep.
 
 Until that is decided, keep both working and keep the tests honest about which

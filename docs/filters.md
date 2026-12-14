@@ -30,13 +30,13 @@ def my_svg_filter(svg: str) -> str:
 The classic module ships a handful of each. SVG filters operate on the CSS
 `fill:rgb(...);` syntax that `pdftocairo` emits, not on `fill="..."` attributes.
 
-| Hook | Function | What it does |
-|------|----------|--------------|
-| PDF  | `pdf_grayscale`        | Convert every page to grayscale (Ghostscript). |
-| SVG  | `svgo`                 | Shrink markup through the `svgo` optimiser. |
-| SVG  | `svg_transparent_white`| Turn pure-white fills into `fill:none`. |
-| SVG  | `svg_fill0`            | Repaint everything with the most common fill. |
-| SVG  | `svg_fill1`            | Repaint everything with the second most common fill. |
+| Hook | Function                | What it does                                         |
+| ---- | ----------------------- | ---------------------------------------------------- |
+| PDF  | `pdf_grayscale`         | Convert every page to grayscale (Ghostscript).       |
+| SVG  | `svgo`                  | Shrink markup through the `svgo` optimiser.          |
+| SVG  | `svg_transparent_white` | Turn pure-white fills into `fill:none`.              |
+| SVG  | `svg_fill0`             | Repaint everything with the most common fill.        |
+| SVG  | `svg_fill1`             | Repaint everything with the second most common fill. |
 
 ## Worked example: grayscale a PDF
 

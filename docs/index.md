@@ -23,10 +23,10 @@ pdf2svg2pdf convert input.pdf --output out.pdf
 ## The pipeline
 
 1. **Split** the PDF into one PDF per page (`pdfseparate` or PyMuPDF).
-2. **PDF to SVG** for each page (`pdftocairo -svg`).
-3. **Filter** the SVG (or the PDF, before the split) — optional.
-4. **SVG to PDF** for each page (`cairosvg`).
-5. **Merge** the pages into the final PDF (`pdfunite`).
+1. **PDF to SVG** for each page (`pdftocairo -svg`).
+1. **Filter** the SVG (or the PDF, before the split) — optional.
+1. **SVG to PDF** for each page (`cairosvg`).
+1. **Merge** the pages into the final PDF (`pdfunite`).
 
 ## External dependencies
 
